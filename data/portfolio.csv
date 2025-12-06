@@ -1,0 +1,9 @@
+project_name,date,label,description
+Genomics VCF Merger,2024-05-12,Bioinformatics,Automated merging of multi-source VCFs for structural variant analysis.
+German B1 Learning App,2024-10-08,Education,A daily interactive German learning assistant with examples and exercises.
+CKB JSON API Builder,2024-07-01,Backend,FastAPI-based service for querying Cancer Knowledgebase JSON files.
+Protein Transformer Model,2024-11-14,MachineLearning,Transformer model predicting protein function from sequences.
+Shiny Portfolio Site,2025-01-05,WebApp,Personal portfolio built with Python Shiny and modular structure.
+Structural Variant UPD Detector,2024-09-20,Bioinformatics,Detects potential UPD regions based on variant density and genotype patterns.
+BigQuery SV JSON Pipeline,2024-05-28,DataEngineering,Pipeline converting SV JSON into BigQuery tables with auto schema.
+FastAPI PubTator Query Tool,2024-06-02,Backend,Service returning PMIDs based on gene and disease queries via PubTator.

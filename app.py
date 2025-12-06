@@ -3,7 +3,7 @@ from modules.ui_components import layout_ui
 from modules.server_logic import load_data, server_logic
 
 df = load_data()
-labels = sorted(df["label"].unique())
+labels = sorted(df["Label"].unique())
 
 app_ui = layout_ui(labels)
 

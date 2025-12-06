@@ -1,0 +1,7 @@
+Project	Description	Label	Date	Link
+eLife Paper	Regulatory networks of KRAB zinc finger genes and transposable elements changed during human brain evolution and disease	Publication	2025-09-10	https://doi.org/10.7554/eLife.103608.3
+EuroBioc 2024 Short Talk	Present TEKRABber as a selected short talk speaker in European Bioconductor Conference 2024, Oxford, United Kingdom.	Presentation	2024-09-05	https://eurobioc2024.bioconductor.org/schedule/
+Bayer Digital Campus Challenge 2023	Champion in Clinical Data Science. LLM model to predict chemical properties focus on antifungals.	Competition	2023-12-14	https://www.youtube.com/live/m6DjGUb8zC0?si=JKDkmM8ZP7kZdwAB&t=1419
+Muenster Evolution Meeting 2023, Speaker	Present the development and usage case of TEKRABber.	Presentation	2023-03-16	https://www.uni-muenster.de/Evolution/MEM/pastmeetings/mem2023.html
+NCTR Indel Calling from Oncopanel Seqeuncing Challenge Phase 2	Won the prize of Best Precision in a variant calling competition held by precisionFDA. 	Competition	2022-07-26	https://precision.fda.gov/challenges/22/results
+TEKRABber	An R Bioconductor software to analyze orthologs and transposable elements between species.	Software	2022-02-23	https://www.bioconductor.org/packages/release/bioc/html/TEKRABber.html
